@@ -1,0 +1,12 @@
+# Nmap 7.98 scan initiated Wed Dec 10 18:07:13 2025 as: nmap -oX - -sV -sC -oN scan_results 10.50.133.228
+Nmap scan report for 10.50.133.228
+Host is up (0.019s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+53/tcp open  domain  dnsmasq 2.51
+| dns-nsid: 
+|_  bind.version: dnsmasq-2.51
+MAC Address: 6E:E3:91:8B:23:9B (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec 10 18:07:34 2025 -- 1 IP address (1 host up) scanned in 21.69 seconds
